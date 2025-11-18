@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete a Form</title>
+	<link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+<h1>Please complete our survey</h1>
+
+
+<form action="confirmation.html" method="post">
+<fieldset>   
+	<legend>Contact information</legend>
+<div class="div">
+	<label for="email"><u>E</u>mail:</label>
+<input type="email" id="email" name="email" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" accesskey="E" required autofocus>
+</div>
+
+	<label for="fname"><u>F</u>irst name:</label>
+<input type="text" id="fname" name="fname" pattern="[A-Za-z]+" accesskey="F" required >
+
+	<label for="lname"><u>L</u>ast name:</label>
+	<input type="text" id="lname" name="lname" pattern="[A-Za-z]+" accesskey="L" required>	
+</fieldset> 
+
+<fieldset>
+	<legend>Geographical information</legend>
+<div class="div">
+	<label for="state"><u>S</u>tate:</label>
+	<input type="state" id="state" name="state" inputmode="numeric" pattern="[A-Za-z]+" accesskey="S" minlength="2" maxlength="2" required placeholder="Two characters">
+
+	<label for="zip"><u>Z</u>ip Code:</label>
+<input type="zip" id="zip" name="zip" inputmode="numeric" pattern="\d+" accesskey="Z" minlength="5" maxlength="5" required placeholder="Five digits">
+</div>
+</fieldset> 
+
+
+<fieldset>
+<legend>Source</legend>
+<div class="div">
+	<lable for="hear">How did you hear about us?</lable>
+	<select name="hear" id="hear">
+		<option value="Web Search">Web Search</option>
+		<option value="Facebook">Facebook</option>
+		<option value="Instagram">Instagram</option>
+		<option value="Tiktok">Tiktok</option>
+		<option value="Ad">Ad</option>
+		<option value="TV commercial">TV commercial</option>
+		<option value="Radio">Radio</option>
+		<option value="Friends or family">Friends or family</option>
+		<option value="other">other</option>
+	</select>	
+
+	<label for="comments">Additional comments:</label>
+	<textarea type="comments" id="comments" name="comments"  placeholder="Add your comment here."></textarea>
+</div>
+</fieldset>
+
+
+
+	<button type="submit" id="button1">Submit</button>
+
+	<button type="reset" id="button2">Reset</button>
+
+
+
+
+
+</form>
+</body>
+</html>
